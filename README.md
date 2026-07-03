@@ -1,4 +1,6 @@
-# Villain's Hat — Quick Check
+> **Website:** [villainhat.com](https://villainhat.com)
+
+> # Villain's Hat — Quick Check
 
 **A free Claude Skill and Custom GPT that helps founders and product teams find the bad actors lurking in their AI products before those actors find them.**
 
@@ -177,7 +179,7 @@ For all of that, go to [villainhat.com/investigations](https://villainhat.com/in
 
 ## About the author
 
-Pavitra S. Tandon is an AI & UX Consultant with 16 years designing products at McKinsey, Ryanair, Cognizant (Barclays consumer app), Cornerstone OnDemand, and Smartbox Group. She now runs [Villain's Hat](https://villainhat.com), hosts the [AI Momentum Podcast](https://youtube.com/@PavitraST), writes at [pavitrastandon.substack.com](https://pavitrastandon.substack.com), and runs [UX Reviewer Consultancy](https://uxreviewer.com).
+Pavitra S. Tandon is an AI & UX Consultant with 16 years designing products at McKinsey, Ryanair, Cognizant (Barclays consumer app), Cornerstone OnDemand, and Smartbox Group. She now runs [Villain's Hat](https://villainhat.com), (https://www.villainhat.com/about), hosts the [AI Momentum Podcast](https://youtube.com/@PavitraST), writes at [pavitrastandon.substack.com](https://pavitrastandon.substack.com), and runs [UX Reviewer Consultancy](https://uxreviewer.com).
 
 
 ---
